@@ -49,9 +49,9 @@ The following algorithms were implemented:
 •	Gradient Boosting Classifier
 Model Evaluation Results
 Model	               Accuracy	     Precision	 Recall	  F1-score   ROC-AUC
-Logistic Regression	73.38%	       60.32%	 70.37%	  64.96%     81.26%
-Random Forest	        74.03%	       61.67%	68.52%	  64.91%     82.91%
-Gradient Boosting	74.03%	       62.07%	66.67%	  64.29%     80.93%
+Logistic Regression	   73.38%	       60.32%	 70.37%	  64.96%     81.26%
+Random Forest	       74.03%	       61.67%	68.52%	  64.91%     82.91%
+Gradient Boosting	  74.03%	       62.07%	66.67%	  64.29%     80.93%
 Selected Model: Logistic Regression
 Logistic Regression was selected because it achieved:
 •	Accuracy: 73.38%
@@ -72,20 +72,6 @@ Glucose recorded the highest permutation importance, indicating its substantial 
 These results describe predictive relationships and do not establish medical causation.
 Project Structure
 Diabetes_Prediction_Capstone/
-│
-├── data/
-│   └── diabetes.csv
-│
-├── notebooks/
-│   └── Diabetes_Prediction_Capstone.ipynb
-│
-├── models/
-│   └── diabetes_prediction_pipeline.joblib
-│
-├── reports/
-│   └── Diabetes_Prediction_Project_Summary_Report.pdf
-│
-└── README.md
 Technologies and Libraries
 •	Python
 •	Jupyter Notebook
